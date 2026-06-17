@@ -1,0 +1,9 @@
+[submodule "poky"]
+	path = poky
+	url = https://git.yoctoproject.org/poky
+[submodule "meta-tegra"]
+	path = meta-tegra
+	url = git@github.com:OE4T/meta-tegra.git
+[submodule "openembedded-core"]
+	path = openembedded-core
+	url = https://git.openembedded.org/openembedded-core

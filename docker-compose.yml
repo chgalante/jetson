@@ -1,0 +1,6 @@
+services:
+  poky:
+    image: crops/poky:ubuntu-22.04
+    platform: "linux/amd64"
+    stdin_open: true   # docker run -i
+    tty: true          # docker run -t
